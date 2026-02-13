@@ -45,7 +45,7 @@ Since this is a static website, you can run it easily:
 
 1.  **Clone the repository**:
     ```bash
-    git clone https://github.com/[username]/RapidPapers.git
+    git clone https://github.com/adarshxz/RapidPapers.git
     ```
 2.  **Open locally**:
     Simply open `index.html` in any modern web browser.
